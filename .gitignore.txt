@@ -1,0 +1,21 @@
+# Ignorar tudo por padrão
+*
+
+# Permitir themes e plugins
+!themes/
+!themes/**
+!plugins/
+!plugins/**
+
+# Ignorar arquivos desnecessários dentro deles
+**/.DS_Store
+**/Thumbs.db
+**/node_modules/
+**/.sass-cache/
+**/*.log
+
+# Ignorar plugins que você não quer versionar (ex: pagos/gerados)
+plugins/akismet/
+plugins/hello.php
+plugins/kadence-blocks
+plugins/ultimate-member
